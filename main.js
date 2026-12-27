@@ -49,8 +49,8 @@ function countdown(dateEnd) {
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Website launch date: 15 February 2027, midnight IST
-    countdown("2027-02-15T00:00:00+05:30");
+    // Website launch date: 15 Jan 2027, midnight IST
+    countdown("2027-01-15T00:00:00+05:30");
 
     // Hide preloader
     setTimeout(function () {
